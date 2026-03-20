@@ -1,0 +1,167 @@
+body {
+    margin: 0;
+    font-family: Arial;
+    background: #111b21;
+}
+
+/* MAIN LAYOUT */
+.app {
+    display: flex;
+    height: 100vh;
+}
+
+/* SIDEBAR */
+.sidebar {
+    width: 30%;
+    background: #202c33;
+    color: white;
+    display: flex;
+    flex-direction: column;
+}
+
+.sidebar-header {
+    padding: 15px;
+    background: #2a3942;
+    font-weight: bold;
+}
+
+.chat-list {
+    flex: 1;
+    overflow-y: auto;
+}
+
+.chat-item {
+    padding: 15px;
+    border-bottom: 1px solid #2a3942;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.chat-item:hover {
+    background: #2a3942;
+    transform: scale(1.02);
+}
+
+.active {
+    background: #2a3942;
+}
+
+/* CHAT SECTION */
+.chat-section {
+    width: 70%;
+    display: flex;
+    flex-direction: column;
+}
+
+/* HEADER */
+.chat-header {
+    padding: 15px;
+    background: #2a3942;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+/* MESSAGES */
+.messages {
+    flex: 1;
+    padding: 10px;
+    overflow-y: auto;
+    background: #0b141a;
+}
+
+/* MESSAGE BUBBLES */
+.message {
+    max-width: 65%;
+    padding: 10px 14px;
+    margin: 6px;
+    border-radius: 10px;
+    font-size: 14px;
+    line-height: 1.4;
+}
+
+.sent {
+    background: #005c4b;
+    color: white;
+    margin-left: auto;
+    border-bottom-right-radius: 2px;
+}
+
+.received {
+    background: #202c33;
+    color: white;
+    margin-right: auto;
+    border-bottom-left-radius: 2px;
+}
+
+/* INPUT AREA */
+.input-area {
+    display: flex;
+    padding: 10px;
+    background: #2a3942;
+    gap: 8px;
+    align-items: center;
+}
+
+#messageInput {
+    flex: 1;
+    padding: 12px;
+    border-radius: 20px;
+    border: none;
+    outline: none;
+}
+
+input {
+    padding: 10px;
+    border: none;
+    border-radius: 5px;
+}
+
+#username {
+    flex: 1;
+}
+
+#messageInput {
+    flex: 3;
+}
+
+button {
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+    border: none;
+    background: #00a884;
+    color: white;
+    cursor: pointer;
+    font-size: 18px;
+    transition: 0.2s;
+}
+
+button:hover {
+    background: #02c39a;
+    transform: scale(1.1);
+}
+
+.message {
+    animation: fadeIn 0.2s ease-in;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+.messages::-webkit-scrollbar {
+    width: 6px;
+}
+
+.messages::-webkit-scrollbar-thumb {
+    background: #555;
+    border-radius: 10px;
+}

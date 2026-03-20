@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>ChatFlow</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="app">
+
+    <!-- LEFT SIDEBAR -->
+    <div class="sidebar">
+        <div class="sidebar-header">ChatFlow</div>
+
+       <div class="chat-list">
+    <div class="chat-item">aadi</div>
+    <div class="chat-item">aaditi</div>
+    <div class="chat-item">user3</div>
+</div>
+    </div>
+
+    <!-- RIGHT CHAT -->
+    <div class="chat-section">
+
+        <div class="chat-header">
+    <span>💬 ChatFlow</span>
+    <span id="userDisplay"></span>
+</div>
+
+        <div id="messages" class="messages"></div>
+
+        <div class="input-area">
+            <input id="messageInput" placeholder="Type a message..." />
+            <button onclick="sendMessage()">➤</button>
+        </div>
+
+    </div>
+
+</div>
+
+<script src="/socket.io/socket.io.js"></script>
+<script src="script.js"></script>
+
+</body>
+</html>
